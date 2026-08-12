@@ -1,0 +1,63 @@
+.settings {
+  text-align: left;
+}
+
+.settings h1 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.settings section {
+  margin-bottom: 24px;
+}
+
+.settings h2 {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.settings-choice-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.settings-choice {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.settings-choice.active {
+  background: var(--primary);
+  color: var(--primary-on);
+  border-color: var(--primary);
+}
+
+.settings-muted {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 4px 0;
+}
+
+.settings-error {
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.settings-action {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-right: 8px;
+  margin-top: 6px;
+}

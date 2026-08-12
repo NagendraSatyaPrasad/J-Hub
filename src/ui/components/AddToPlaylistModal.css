@@ -1,0 +1,72 @@
+.add-to-playlist-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 50;
+}
+
+.add-to-playlist-sheet {
+  width: 100%;
+  max-width: 480px;
+  background: var(--surface);
+  border-radius: 16px 16px 0 0;
+  padding: 20px;
+}
+
+.add-to-playlist-sheet h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+.add-to-playlist-list {
+  max-height: 240px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.add-to-playlist-item {
+  text-align: left;
+  padding: 10px 4px;
+  border: none;
+  background: none;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.add-to-playlist-new {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.add-to-playlist-new input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.add-to-playlist-new button {
+  border: none;
+  background: var(--primary);
+  color: var(--primary-on);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+
+.add-to-playlist-cancel {
+  width: 100%;
+  margin-top: 12px;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  padding: 8px;
+}

@@ -1,0 +1,69 @@
+.queue {
+  text-align: left;
+}
+
+.queue h1 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.queue-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.queue-row.active .queue-row-title {
+  color: var(--primary);
+}
+
+.queue-row.dragging {
+  opacity: 0.4;
+}
+
+.queue-handle {
+  color: var(--text-muted);
+  cursor: grab;
+  padding: 8px;
+}
+
+.queue-row-main {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 10px 4px;
+}
+
+.queue-row-title {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.queue-row-artist {
+  font-size: 12px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.queue-remove {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 8px;
+}
+
+.queue-empty {
+  text-align: center;
+  padding: 64px 16px;
+  color: var(--text-muted);
+}

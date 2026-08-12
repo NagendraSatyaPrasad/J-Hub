@@ -1,0 +1,62 @@
+.playlist-detail {
+  text-align: left;
+}
+
+.playlist-detail-back {
+  border: none;
+  background: none;
+  color: var(--primary);
+  font-size: 13px;
+  padding: 4px 0 12px;
+}
+
+.playlist-detail-name {
+  width: 100%;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  background: none;
+  color: var(--text);
+  padding: 4px 0;
+  margin-bottom: 12px;
+}
+
+.playlist-detail-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.playlist-detail-actions button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.playlist-detail-delete {
+  margin-left: auto;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.playlist-detail-muted {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.playlist-detail-remove {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 8px;
+}
+
+.playlist-detail-empty {
+  text-align: center;
+  padding: 64px 16px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,31 @@
+.search {
+  text-align: left;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.search h2 {
+  font-size: 15px;
+  margin: 12px 0 6px;
+}
+
+.search-empty {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.search-playlist-row {
+  display: block;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}

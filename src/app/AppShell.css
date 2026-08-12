@@ -1,0 +1,16 @@
+.app-shell {
+  min-height: 100svh;
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+  background: var(--bg);
+}
+
+.app-content {
+  padding: 16px 16px calc(var(--nav-height) + var(--player-height) + 16px);
+  min-height: 100svh;
+}
+
+.app-content.no-mini-player {
+  padding-bottom: calc(var(--nav-height) + 16px);
+}

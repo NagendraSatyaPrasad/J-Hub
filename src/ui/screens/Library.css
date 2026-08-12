@@ -1,0 +1,78 @@
+.library {
+  text-align: left;
+}
+
+.library-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.library-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.library-tab {
+  border: none;
+  background: var(--surface-variant);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.library-tab.active {
+  background: var(--primary);
+  color: var(--primary-on);
+}
+
+.library-sync {
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.library-groups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.library-group-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: left;
+}
+
+.library-group-art {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.library-group-name {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.library-group-count {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.library-back {
+  border: none;
+  background: none;
+  color: var(--primary);
+  font-size: 13px;
+  padding: 8px 4px;
+}
