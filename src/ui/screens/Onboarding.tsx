@@ -36,7 +36,7 @@ export function Onboarding({ onConnected }: { onConnected: () => void }) {
 
   return (
     <div className="onboarding">
-      <img src="/favicon.svg" alt="" className="onboarding-logo" />
+      <img src="favicon.svg" alt="" className="onboarding-logo" />
       <h1 className="onboarding-brand">J-Hub</h1>
       <h2 className="onboarding-tagline">Connect your music</h2>
       <p className="onboarding-subtitle">

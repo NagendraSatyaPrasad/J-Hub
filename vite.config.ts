@@ -4,6 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/J-Hub/',
   plugins: [
     react(),
     VitePWA({
@@ -15,10 +16,11 @@ export default defineConfig({
         theme_color: '#6750a4',
         background_color: '#141218',
         display: 'standalone',
-        start_url: '/',
+        start_url: '/J-Hub/',
+        scope: '/J-Hub/',
         icons: [
           {
-            src: '/favicon.svg',
+            src: '/J-Hub/favicon.svg',
             sizes: 'any',
             type: 'image/svg+xml',
           },
